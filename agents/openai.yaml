@@ -1,0 +1,3 @@
+display_name: TopN Multi-Pool Analysis
+short_description: Compare TopN replay runs as a multi-pool portfolio with cap tiers and tail-risk diagnostics.
+default_prompt: Analyze selected TopN replay runs as a multi-pool portfolio and produce the standard report.
